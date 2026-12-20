@@ -1,0 +1,12 @@
+# Fichiers compilés
+out/
+*.class
+
+# IntelliJ IDEA : réglages personnels (les fichiers partagés de .idea/ restent versionnés)
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+.idea/dictionaries/
+
+# macOS
+.DS_Store
